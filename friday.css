@@ -1,0 +1,45 @@
+* {
+    padding-left: 30px;
+    padding-right: 20px;
+}
+
+h1{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+hr {
+    background-color: black;
+}
+
+.input {
+    height: 40px;
+    border-radius: 20px;
+    background-color: beige;
+    color: black;
+}
+
+#date {
+    height: 20px;
+    border-radius: 10px;
+}
+
+#select {
+    height: 20px;
+    border-radius: 10px;
+}
+
+body {
+    background-color: rgb(164, 127, 199);
+    color: white;
+}
+
+.submit {
+    display: block;
+    height: 20px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    width: fit-content;
+
+}
